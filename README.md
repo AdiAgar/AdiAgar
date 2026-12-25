@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Aditya Agarwal, Zoho Developer in Jaipur, India. I automate the boring stuff, then hang a nimbu mirchi so nothing breaks. Stack: Zoho CRM, Creator, Deluge, REST APIs, webhooks, AWS, Python, SQL.">
+  <img src="assets/terminal.svg" width="100%" alt="Aditya Agarwal, Zoho Developer in Jaipur, India. I automate the boring stuff, then hang a nimbu mirchi so nothing breaks. Stack: Zoho CRM, Creator, Deluge, REST APIs, webhooks, Python, SQL. Learning AWS, one brick at a time: a little brick character carries an AWS brick to the stack.">
 </p>
 
 <p align="center">
